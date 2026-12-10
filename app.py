@@ -174,7 +174,7 @@ def chart(results):
 def main():
     st.set_page_config(page_title='Explorador EPA', layout='wide')
     st.title('Explorador EPA')
-    st.caption(f'España y Aragón · Microdatos del INE · Desarrollado por {AUTHOR}')
+    st.caption(f'España y Aragón · Microdatos del INE · Desarrollado por {AUTHOR} · Equipo asesor del Consejo Económico y Social de Aragón (CESA)')
 
     with st.sidebar:
         st.header('Datos')
